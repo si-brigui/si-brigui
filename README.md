@@ -1,7 +1,22 @@
--# 👋 Hi, I’m @si-brigui (Mohamed Radhi Brigui)
+# Hi, I'm Mohamed Radhi Brigui
 
-- 👀 I’m interested in Artificial Intelligence, Machine Learning, and Software Development.
+M.Sc. Computer Science student with a B.Sc. from TU Dortmund.
+I work on AI, large language models and human-robot interaction,
+and I like turning ideas into tools people can try in the browser.
 
-- 💞️ I’m looking to collaborate on projects related to web development, including innovative software solutions, web applications, and user experience design.
-- 📫 How to reach me: [briguimed.radhi@gmail.com] | [https://www.linkedin.com/in/mohamed-radhi-brigui-169588332?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BT9KclHDiTw2O2pncMEPjHQ%3D%3D]
-- ⚡ Fun fact: I’m pursuing a Bachelor’s in Computer Science at TU Dortmund while mastering the art of balancing studies and work life. I’m always curious about emerging technologies!
+## Projects
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Ask Your Docs** | Ask questions about your PDFs. BM25 retrieval, answers with page citations, optional LLM. | [Demo](https://askyourdocs2026.netlify.app/) · [Code](https://github.com/si-brigui/ask-your-docs) |
+| **Job ↔ CV Matcher** | Explainable matching between a job ad and a CV in English and German, with LLM bullet points and a cover letter. | [Demo](https://cvjobmatcher.netlify.app/) · [Code](https://github.com/si-brigui/job-cv-matcher) |
+| **Particle Filter Localization** | Monte Carlo localization of a robot with a planning autopilot and the kidnapped robot problem. | [Demo](https://localisation-4.netlify.app/) · [Code](https://github.com/si-brigui/particle-filter-localization) |
+| **Path Planning Visualizer** | Draw walls and mud on a grid and watch A*, Dijkstra, BFS and greedy best-first search find a route. | [Demo](https://visualizer-4.netlify.app/) · [Code](https://github.com/si-brigui/path-planning-visualizer) |
+
+## Tools I use
+
+Python · JavaScript · React · LLM APIs · RAG · NLP · Docker · Git
+
+## Contact
+
+[Portfolio](https://mohamed-radhi-brigui-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/mohamed-radhi-brigui-169588332/)
