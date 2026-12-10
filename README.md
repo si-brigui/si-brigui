@@ -19,4 +19,4 @@ Python · JavaScript · React · LLM APIs · RAG · NLP · Docker · Git
 
 ## Contact
 
-[Portfolio](https://mohamed-radhi-brigui-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/mohamed-radhi-brigui-169588332/)
+[LinkedIn](https://www.linkedin.com/in/mohamed-radhi-brigui-169588332/)
